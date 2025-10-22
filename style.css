@@ -1,0 +1,17 @@
+body {
+  background-color: #f9f9f9;
+  text-align: center;
+  margin-top: 90px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  grid-gap: 15px;
+  justify-content: center;
+}
+
+img {
+  width: 120px;
+  height: 120px;
+}
